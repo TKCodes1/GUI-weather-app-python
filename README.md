@@ -29,8 +29,8 @@ A python application that fetches real-time weather data from Open-Meteo API and
 
 ## 🧰Tools used:
 - Python
-- Open-Mateo weather API
-- Open-Mateo geocoding API
+- Open-Meteo weather API
+- Open-Meteo geocoding API
 - requests library
 
 ---
